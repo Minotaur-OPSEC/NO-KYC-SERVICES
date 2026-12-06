@@ -44,6 +44,8 @@ Cryptoho.st: https://kycnot.me/static/img/cryptoho.st.webp
 
 Kyun: https://kyun.host
 
+PhantomVPS: https://phantomvps.com
+
 
 ## Telefone (Phone):
 
